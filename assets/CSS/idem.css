@@ -1,0 +1,33 @@
+.alignement{
+    text-align: center;
+    
+}
+.test{
+    margin-left: 10%;
+    box-shadow: 100%;
+    border: 2px;
+}
+input{
+    width: 70%;
+    padding: 0.5%;
+    border-color: rgb(207, 161, 207);
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    border-bottom-left-radius: 7px;
+    border-bottom-right-radius: 7px;
+}
+label{
+    margin-right:180px ;
+}
+input::placeholder{
+    color: rgb(207, 161, 207);
+
+}
+
+button{
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    border-bottom-left-radius: 7px;
+    border-bottom-right-radius: 7px;
+    border:none;
+}
